@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProjectEntity>
+   <activeProfiles>default</activeProfiles>
+   <defaultProfile>default</defaultProfile>
+   <description>Long-running test suite (1+ hour) for Katalon Studio demo</description>
+   <globalVariableFilePaths>
+      <globalVariableFilePath>Profiles/default.glbl</globalVariableFilePath>
+   </globalVariableFilePaths>
+   <name>LongRunningKatalonTests</name>
+   <projectId>34e073f9-ea20-4c5a-ab0f-8889932395ff</projectId>
+</ProjectEntity>

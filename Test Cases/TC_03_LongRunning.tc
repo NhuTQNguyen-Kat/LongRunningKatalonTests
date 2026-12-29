@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Long-running test case 3 of 20. Sleeps for 4 minutes.</description>
+   <name>TC_03_LongRunning</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>33968dfa-72f5-446d-a854-40e85d57e72d</testCaseGuid>
+</TestCaseEntity>
